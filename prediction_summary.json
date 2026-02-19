@@ -1,0 +1,9 @@
+{
+  "total_satellites": 4183,
+  "prediction_distribution": {
+    "SAFE": 4183
+  },
+  "high_risk_count": 0,
+  "accuracy": 92.61295720774564,
+  "timestamp": "2025-10-31T01:23:49.829853"
+}
